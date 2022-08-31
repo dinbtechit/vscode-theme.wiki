@@ -134,7 +134,7 @@ Awesome, you have successfully completed the coding. You are almost there!
     ``` md
     ## [Unreleased]
     ### Added
-    - (fixes #4) Added extensive syntax highlighting for Go
+    - (feature #15) Added extensive syntax highlighting for Go
     ```
 
 11. Update `README.md`:
