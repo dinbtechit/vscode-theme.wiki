@@ -129,7 +129,20 @@ Awesome, you have successfully completed the coding. You are almost there!
 
 9. Increment the `pluginVersion` in `gradle.properties`. We are using semantic versioning. Adding new language support is a major release so we will increment the version from `1.5.4` to `1.6.0`
 
-10. Submit a Pull Reqeuest against the `main` branch. 
+10. Update `CHANGELOG.md` - Add the following under the `## [Unreleased]`. Github actions will automatically update the Unreleased to the appropriate version from `gradle.properties`
+    
+    ``` md
+    ## [Unreleased]
+    ### Added
+    - (fixes #4) Added extensive syntax highlighting for Go
+    ```
+
+11. Update `README.md`:
+
+    1. In `Supported Languages` section  -> move the `Go` from Basic Syntax highlighting to the Advance Syntax highlighting.
+    2. In the RoadMap section -> Remove GoLang  
+
+12. Submit a Pull Request against the `main` branch. 
     
     > Note once your PR is approved and merged to the main branch. Github actions will automatically kick off a build and release the plugin to the Jetbrains Market place. Once it is released in the market place it will take about a day or two for Jetbrains to approve the release.
 
