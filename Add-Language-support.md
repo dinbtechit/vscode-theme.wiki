@@ -19,7 +19,7 @@ In this example we will be adding additional highlighting for GoLang.
    # Java
    export JAVA_HOME="/opt/homebrew/opt/openjdk@11"
    export PATH="$JAVA_HOME/bin:$PATH"
-   export CPPFLAGS="-I/opt/homebrew/opt/openjdk@11/include
+   export CPPFLAGS="-I$JAVA_HOME/include
    ``` 
 
 ## Workspace Setup
