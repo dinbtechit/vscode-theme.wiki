@@ -8,8 +8,13 @@ In this example we will be adding additional highlighting for GoLang.
    Install 
    ```
    brew install openjdk@11
+
+   # Create Symbolic Link
+   mkdir -p /Library/Java/JavaVirtualMachines
+   cd /Library/Java/JavaVirtualMachines
+   ln -s [/opt/homebrew/opt/openjdk@11](mailto:/opt/homebrew/opt/openjdk@11)/libexec/openjdk.jdk openjdk-11.jdk
    ```
-   Add environment variables in ~/.zprofile
+   edit ~/.zprofile
 
    ```
    vi ~/.zprofile
@@ -140,7 +145,7 @@ Awesome, you have successfully completed the coding. You are almost there!
     1. In `Supported Languages` section  -> move the `Go` from Basic Syntax highlighting to the Advance Syntax highlighting.
     2. In the RoadMap section -> Remove GoLang  
 
-11. Commit all your changes and Submit a Pull Request against the `main` branch. 
+11. Commit all your changes, push the branch to remote and Submit a Pull Request against the `main` branch. 
     
     > Note once your PR is approved and merged to the main branch. Github actions will automatically kick off a build and release the plugin to the Jetbrains Market place. Once it is released in the market place it will take about a day or two for Jetbrains to approve the new version of the plugin and show up in your IDE.
 
