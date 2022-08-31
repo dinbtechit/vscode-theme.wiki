@@ -22,7 +22,7 @@ In this example we will be adding additional highlighting for GoLang.
    and add the following JDK env variables
    ```
    # Java
-   export JAVA_HOME="/opt/homebrew/opt/openjdk@11"
+   export JAVA_HOME="/opt/homebrew/opt/openjdk@11/libexec/openjdk.jdk/Contents/Home"
    export PATH="$JAVA_HOME/bin:$PATH"
    export CPPFLAGS="-I$JAVA_HOME/include"
    ``` 
