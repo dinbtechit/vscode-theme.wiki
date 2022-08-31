@@ -142,7 +142,7 @@ Awesome, you have successfully completed the coding. You are almost there!
 
 11. Commit all your changes and Submit a Pull Request against the `main` branch. 
     
-    > Note once your PR is approved and merged to the main branch. Github actions will automatically kick off a build and release the plugin to the Jetbrains Market place. Once it is released in the market place it will take about a day or two for Jetbrains to approve the release.
+    > Note once your PR is approved and merged to the main branch. Github actions will automatically kick off a build and release the plugin to the Jetbrains Market place. Once it is released in the market place it will take about a day or two for Jetbrains to approve the new version of the plugin and show up in your IDE.
 
 
 # Done! 
