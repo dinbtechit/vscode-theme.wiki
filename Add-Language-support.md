@@ -12,7 +12,7 @@ In this example we will be adding additional highlighting for GoLang.
    # Create Symbolic Link
    mkdir -p /Library/Java/JavaVirtualMachines
    cd /Library/Java/JavaVirtualMachines
-   ln -s [/opt/homebrew/opt/openjdk@11](mailto:/opt/homebrew/opt/openjdk@11)/libexec/openjdk.jdk openjdk-11.jdk
+   ln -s /opt/homebrew/opt/openjdk@11/libexec/openjdk.jdk openjdk-11.jdk
    ```
    edit ~/.zprofile
 
