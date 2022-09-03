@@ -130,7 +130,7 @@ class GoAnnotator : BaseAnnotator() {
 
 Awesome, you have successfully completed the coding. You are almost there!
 
-8. Increment the `pluginVersion` in `gradle.properties`. We are using semantic versioning. Adding new language support is a major release so we will increment the version from `1.5.4` to `1.6.0`
+8. Increment the `pluginVersion` in `gradle.properties`. We are using semantic versioning. Adding new language support is a minor release so we will increment the version from `1.5.4` to `1.6.0`
 
 9. Update `CHANGELOG.md` - Add the following under the `## [Unreleased]`. Github actions will automatically update the Unreleased to the appropriate version from `gradle.properties`
     
