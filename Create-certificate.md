@@ -37,6 +37,6 @@ The content of the chain.crt file will be used for the [signPlugin.certificateCh
 Generate Base64 Files and paste them in actions -> secret variables
 
 ```
-openssl enc -A -base64 -in ngxs_private.pem -out ngxs_private_base64.pem
-openssl enc -A -base64 -in ngxs_chain.crt -out ngxs_chain-base64.crt 
+openssl enc -A -base64 -in private.pem -out private_base64.pem
+openssl enc -A -base64 -in chain.crt -out chain-base64.crt 
 ```
